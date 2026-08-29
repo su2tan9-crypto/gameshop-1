@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameShop</title>
+</head>
+<body>
+    <h1>Магазин Игр Айса</h1>
+    <hr>
+
+    <style>
+        body{
+            background-color: black;
+            color: blanchedalmond;
+        }
+        a{
+            color: antiquewhite;
+        }
+    </style>
+
+    {% for game in games %}
+    <img src="/static/images/{{ game.image }}" width="130">
+    <p>
+        <a href="/game/{{ game.id }}">{{ game.name }}</a>
+    </p>
+    {% endfor %}
+
+</body>
+</html>
